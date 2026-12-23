@@ -177,8 +177,7 @@ Most developers juggle five or six dev servers across different folders, each wi
 ```
 devenv-manager-mern/
 ├── README.md
-├── docs/
-│   └── screenshots/              # UI screenshots referenced above
+├── screenshots/                  # UI screenshots referenced above
 ├── server/
 │   ├── index.js                  # App setup, DB connection, routes
 │   ├── seed.js                   # Demo user + sample projects
